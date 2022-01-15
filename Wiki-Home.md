@@ -5,9 +5,9 @@ You had already some brief information about the project in README, but hopefull
 
 ## About INPUT
 
-The INPUT encyclopaedia/magazine was originally published in the United Kingdom by Marshall-Cavendish in 1984. Apparently it did not take long for it to have localised editions in a number of countries very soon. One of those was the 1985 edition by Abril for Brazil, where it became hugely popular and is still remembered as a classic. I bought my incomplete bound collection many, many years later.
+The INPUT encyclopaedia/magazine was originally published in the United Kingdom by Marshall-Cavendish in 1984. Apparently it did not take long for it to have localised editions in a number of countries very soon, with [great success](http://redparsley.blogspot.com/2016/08/input-magazine-retrospective.html). One of those was the 1985 edition by Abril for Brazil, where it became hugely popular and is still remembered as a classic. I bought my incomplete bound collection many, many years later.
 
-Only recently I could have a look in [the originals](https://archive.org/details/inputmagazine), and I quickly found that the colorful illustrations were all reused, the texts were practically verbatim translated, but a big part of the BASIC code was fully rewritten for [the Brazilian edition](https://archive.org/details/input-volume5). Strings would have to be translated to Portuguese anyway, but the biggest problem was that the computers sold in Brazil were quite different (well, computers _were_ quite different back then).
+Only recently I could have a look in [the British originals](https://archive.org/details/inputmagazine), and I quickly found that the colorful illustrations were all reused, the texts were practically verbatim translated, but a big part of the BASIC code was fully rewritten for [the Brazilian edition](https://archive.org/details/input-volume5). Strings would have to be translated to Portuguese anyway, but the biggest problem was that the computers sold in Brazil were quite different (well, computers _were_ quite different back then).
 
 | UK INPUT - Supported machines | Brazilian INPUT - Supported machines |
 | ---- | ---- |
@@ -19,8 +19,8 @@ Only recently I could have a look in [the originals](https://archive.org/details
 | Acorn Electron / BBC |   |
 | Dragon 32/64 |  |
 |  | TRS-80 Model III (Prologica CP-300, CP-500) |
-|  | MPF-2 (Microdigital TK-2000) |
-|  | Apple II+/E (lots of clones) |
+|  | [MPF-2](https://en.wikipedia.org/wiki/Microprofessor_II) (Microdigital TK-2000) |
+|  | [Apple II+/E](https://en.wikipedia.org/wiki/Apple_II) (lots of clones) |
 |  | MSX (Gradiente Expert, Sharp Hotbit) | 
 
 
@@ -30,9 +30,9 @@ When I was around 10, already famed as a nerdish book rat, a neighbour gave me a
 
 It was a *life changing* gift. I absolutely and immediately fell in love with the magazines, computing and programming. That´s directly why I became an IT journalist many years later, an avid reader of everything computer-related, a passionate computer science amateur student and later an IT professional.
 
-Beautiful graphics and pages, biographies, machine details, clear and engaging texts. Years later I could buy other contemporary and related publications such as INPUT, "Microcomputador - Curso Prático" (Rio Gráfica; a version of Orbis' _The Home Computer Advanced Course_) and the older "Enciclopédia Prática de Informática" (Abril 1984, a translation of the Spanish _Enciclopedia Practica de la Informatica_ by Nueva Lente/Ingelek), all of them a bit less brilliant &ndash; but, to this day, I have _very rarely_ seen any more modern computer-related material, online or print, with similar quality, attractiveness and clarity of these encyclopaedias. Their mission in the ["computer literacy" governmental efforts of the era](https://en.wikipedia.org/wiki/Computer_literacy) were brilliantly accomplished.
+Beautiful graphics and pages, biographies, machine details, clear and engaging texts. Years later I could buy other contemporary and related publications such as INPUT, "Microcomputador - Curso Prático" (Rio Gráfica; a version of Orbis' _[The Home Computer Advanced Course](https://archive.org/details/The_Home_Computer_Advanced_Course_01)_) and the older "Enciclopédia Prática de Informática" (Abril 1984, a translation of the Spanish _[Enciclopedia Practica de la Informatica](https://archive.org/details/enciclopedia-practica-de-la-informatica_01)_ by Nueva Lente/Ingelek), all of them a bit less brilliant &ndash; but, to this day, I have _very rarely_ seen any more modern computer-related material, online or print, with similar quality, attractiveness and clarity of these encyclopaedias. Their mission in the ["computer literacy" governmental efforts of the era](https://en.wikipedia.org/wiki/Computer_literacy) were brilliantly accomplished.
 
-## Okay, but why all of this?
+## But...
 
 It took a while until I got my first computer, an MSX Expert DDPlus, in February 10th, 1990. Even before that, I had favourite articles in the Globo magazines I would stare at and read again and again many times, and I photocopied an Expert manual from another neighbour, glued it all together into a hard cover _and pages_ shameful kind of book, and wrote some BASIC programs onto a brown-paged copybook.
 
@@ -44,20 +44,18 @@ My interest in programming seemed not to be corresponded and went bleaching. IBM
 
 It seemed like the computer hobby, the beginner-friendly magazines and a reachable programming language were all quickly gone. Probably not just for me.
 
-During high-school I still maintained the idea of becoming a Computer Science student, but in the final weeks I changed my mind for Journalism. The programming virus was already installed in me forever, anyways, so I kept reading about computers and programming.
+During high-school I still maintained the idea of becoming a Computer Science student, but in the final weeks I changed my mind for Journalism. The programming virus was already installed in me forever, anyways, so I kept involved with computers and programming.
 
-But not having dominated programming when it was actually easy still brings me a feeling of unfinished business. Something like a haunting ghost from the past century that gets to keep me unable to actually program something useful, let alone do it professionally. I developed an unsurmountable programmer´s block greatly fed by bad avaliation of interesting but way-too-hard ideas for projects.
+I have since played with C and mostly Tcl/Tk. Also studied or fiddled with some Javascript, QuickBasic, LiveCode, Python, PHP and shell scripting, plus libraries, software design and architecture, etc. I got some good practice and recognised work with SQL and REST API design, which led me to an IT manager position since 2019. Finally, three decades after I tried a computer for the first time, I got myself into a Systems Analysis and Design graduation course in 2021.  
 
-Then one day I had the idea to have a look at these small BASIC programs again, to really analyse them and, who knows, try to port them to more recent languages, for an exercise on code analysis and on small, viable programming practice.
+But till then I had not written a complete, useful program of my own. Over time I developed an unsurmountable programmers block, greatly fed by bad avaliation of interesting but way-too-hard project ideas. I know I have to start slow, but inspiration fades away easily.
 
+Recently I was looking at my shelf of old computer books, manuals and magazines, and I felt that not having dominated the BASIC programming that once started it all is an unfinished business. Something like a past-century ghost still holding me back, dragging chains and saying with his spooky voice "_you don´t get *meeee*_"... Looking back, that BASIC seems so simple in its constraints &ndash; why didn´t I?
 
+Then one day I had the idea to have a look at these small BASIC programs again, with some more computer knowledge under the belt, to really understand them and, who knows, try to port them to more recent languages, as an exercise on code analysis and on small, viable programming practice. It would also be a tribute to INPUT, Curso Globo de Informática and all this beautiful computer material of the 1980s that gave me so much joy and lifetime direction.
 
-
-Brazilian INPUT must have been one of the pioneers of its class in publishing type-in programs for the MSX line. I got an Expert MSX computer some years later. It had a pretty good BASIC, very close to the IBM-PC BASICA and GWBASIC, probably second only to the C64 in the 8-bit kingdom. But it took some other years before I knew of INPUT and found its BASIC  Because I kind of know it better than other BASICs, the MSX programs were my target for this project, but I would gladly accept contributions for the other lines (the English and other editions as well).
-
-## But why?
-
-To keep it short, my MSX computer innoculated me with the programming virus, but I never managed to make something useful with it. 
+So I decided to chase my programming ghost... and that´s it.
 
 
-## So...
+
+
