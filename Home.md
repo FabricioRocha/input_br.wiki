@@ -28,7 +28,7 @@ Only recently I could have a look in [the British originals](https://archive.org
 
 ## Those were the days, my friend
 
-When I was around 10, already famed as a nerdish book rat, a neighbour gave me a pile of partwork magazines which apparently had no much use to her. It was not INPUT. These thin magazines were parts of *Curso Globo de Informática*, a Brazilian edition of Orbis Publishing' *[The Home Computer Course](https://archive.org/details/TheHomeComputerCourse/)*.
+When I was around 10, already famed as a nerdish book rat, a neighbour gave me a pile of partwork magazines which apparently had no much use to her. It was not INPUT. These thin magazines were parts of *[Curso Globo de Informática](https://datassette.org/livros/microcomputador-curso-basico)*, a 1984 Brazilian edition of Orbis Publishing' *[The Home Computer Course](https://archive.org/details/TheHomeComputerCourse/)*.
 
 It was a *life changing* gift. I absolutely and immediately fell in love with the magazines, computing and programming. That´s directly why I became an IT journalist many years later, an avid reader of everything computer-related, a passionate computer science amateur student and later an IT professional.
 
